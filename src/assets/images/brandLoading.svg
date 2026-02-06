@@ -1,0 +1,23 @@
+<svg width="400" height="200" viewBox="0 0 400 100" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="helix-gradient" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#070324"/>
+      <stop offset="100%" stop-color="#00BFFF"/>
+    </linearGradient>
+  </defs>
+
+  <!-- DNA Helix Strands with color animation -->
+  <g stroke="url(#helix-gradient)" stroke-width="2">
+    <path d="M 48 88 L 120 88 L 144 108 L 120 128 L 48 128 L 24 108 Z" fill="#070324">
+      <animate attributeName="fill" values="#070324;#00e5ff;#070324" dur="1.5s" repeatCount="indefinite" />
+    </path>
+    
+    <path d="M 168 88 L 240 88 L 264 108 L 240 128 L 168 128 L 144 108 Z" fill="#070324">
+      <animate attributeName="fill" values="#070324;#00e5ff;#070324" dur="1.5s" begin="0.3s" repeatCount="indefinite" />
+    </path>
+    
+    <path d="M 288 88 L 360 88 L 384 108 L 360 128 L 288 128 L 264 108 Z" fill="#070324">
+      <animate attributeName="fill" values="#070324;#00e5ff;#070324" dur="1.5s" begin="0.6s" repeatCount="indefinite" />
+    </path>
+  </g>
+</svg>
